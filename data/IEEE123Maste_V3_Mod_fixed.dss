@@ -20,7 +20,7 @@ new transformer.MG2_xfmr1 phases=3 windings=2 buses=[93 931] conns=[wye wye] kvs
 new transformer.MG2_xfmr2 phases=3 windings=2 buses=[77 771] conns=[wye wye] kvs=[4.16 4.16] kvas=[1200 1200] XHL=2 %LoadLoss=0.00001 ppm=0.0
 
 
-Redirect        IEEELinecodes.DSS
+Redirect        IEEELineCodes.DSS
 
 New Line.L115            Bus1=149        Bus2=1          LineCode=1    Length=0.4
 
@@ -211,7 +211,7 @@ Set MaxControlIter=30
 New EnergyMeter.Feeder Line.sw1 1
 
 //solve
-Buscoords Buscoords.dat   ! load in bus coordinates
+Buscoords BusCoords.dat   ! load in bus coordinates
 
 ! new relay.R1 monitoredObj=line.L115 
 ! new relay.RTL1 monitoredObj=line.sw2
